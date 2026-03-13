@@ -8,5 +8,5 @@
  * - POST /api/v1/plugins/{plugin_id}/call/settle   -> Settle endpoint (route = "/settle")
  * - POST /api/v1/plugins/{plugin_id}/call/supported   -> Supported endpoint (route = "/supported", GET also works with allow_get_invocation)
  */
-export * from "../verify";
-export * from "../settle";
+export * from "./verify";
+export * from "./settle";

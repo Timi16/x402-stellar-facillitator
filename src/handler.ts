@@ -21,10 +21,7 @@ import type {
   VerifyResponse,
   X402PluginConfig,
 } from "./types";
-import {
-  settle as handleSettleStellar,
-  verify as handleVerifyStellar,
-} from "./stellar";
+import { verify as handleVerifyStellar, settle as handleSettleStellar } from "./stellar";
 
 import { getNetworkConfigByNetwork } from "./utils";
 import { validateVerifyRequest, validateSettleRequest } from "./stellar/utils";

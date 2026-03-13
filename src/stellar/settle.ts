@@ -23,15 +23,16 @@ import {
 import type { PluginAPI, Relayer } from "@openzeppelin/relayer-sdk";
 import { ScVal, StellarTransactionResponse } from "@openzeppelin/relayer-sdk";
 import {
-  DEFAULT_TIMEOUT_SECONDS,
   getNetworkPassphrase,
   mapRelayerNetworkToStellar,
   networksMatch,
   scValToJsonArg,
-} from "../utils";
+} from "./utils";
 
-import { verify } from "../verify";
+import { verify } from "./verify";
 
+// Default timeout in seconds for settlement operations
+const DEFAULT_TIMEOUT_SECONDS = 30;
 type ErrorReason =
   | "invalid_exact_stellar_payload_malformed"
   | "invalid_exact_stellar_payload_wrong_operation"
